@@ -1,8 +1,9 @@
 # CS2OVER
 
-#cs2 external
+*cs2 external*
 
-#what it does
+what it does
+
 basic esp
 basic aimbot
 
@@ -28,20 +29,20 @@ aim key
 
 recoil comp
 
-#how to use
+how to use
 run as admin
 insert to open
 
-#requirements
+requirements
 windows 10/11
 fullscreen windowed
 vc++ redist
 
-#install
+install
 download exe
 run admin
 launch cs2
 press insert
 
-#offsets
+offsets
 pattern scan on start

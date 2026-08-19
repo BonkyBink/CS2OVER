@@ -1,9 +1,8 @@
 # CS2OVER
-KYO
-MENU
-cs2 external
 
-what it does
+#cs2 external
+
+#what it does
 basic esp
 basic aimbot
 
@@ -29,25 +28,20 @@ aim key
 
 recoil comp
 
-how to use
+#how to use
 run as admin
 insert to open
-config saves automatically
 
-requirements
+#requirements
 windows 10/11
 fullscreen windowed
 vc++ redist
 
-install
+#install
 download exe
 run admin
 launch cs2
 press insert
 
-config
-saved as kyo.cfg
-edit or use menu
-
-offsets
+#offsets
 pattern scan on start
